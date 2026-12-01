@@ -37,6 +37,9 @@ _IO_CLASS_OVERRIDES: dict[str, str] = {
     "systime": "system_systemtime",
     "fileio": "file",
     "descselector": "desc_selector",
+    "batt_volt": "battery_voltage",
+    "batt_soc": "battery_soc",
+    "batt_state": "battery_state",
 }
 
 

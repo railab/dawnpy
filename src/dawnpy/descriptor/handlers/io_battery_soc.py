@@ -13,7 +13,7 @@ cpp_class: str = "CIOBattSoc"
 nuttx_requirements: tuple[str, ...] = ("CONFIG_BATTERY_GAUGE",)
 no_fields: bool = True
 pass_through: bool = False
-dtype: str | None = "float"
+dtype: str | None = "uint32"
 variant_dtypes: dict[str, str] = {}
 
 
