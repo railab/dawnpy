@@ -456,6 +456,33 @@ def test_object_id_resolver_io_branches():
     )
     assert descselector_id == expected
 
+    for io_type, class_name in (
+        ("batt_volt", "battery_voltage"),
+        ("batt_soc", "battery_soc"),
+        ("batt_state", "battery_state"),
+    ):
+        batt = ClientIo(
+            io_id=io_type,
+            io_type=io_type,
+            instance=0,
+            dtype="uint32",
+            tags=[],
+            config={"device": 0},
+            timestamp=False,
+            notify=False,
+            rw=False,
+            subtype=None,
+            variant=None,
+        )
+        expected = resolver.decoder.encode(
+            1,
+            _io_class_id(resolver, class_name),
+            _dtype_id(resolver, "uint32"),
+            0,
+            0,
+        )
+        assert resolver.io_objid(batt) == expected
+
     control = ClientIo(
         io_id="ctrl1",
         io_type="control",

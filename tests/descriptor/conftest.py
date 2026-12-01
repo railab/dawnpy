@@ -95,6 +95,9 @@ _IO_CLASS_ALIASES = {
     "gpo": "gpo_single",
     "systime": "system_systemtime",
     "uuid": "system_uuid",
+    "batt_volt": "battery_voltage",
+    "batt_soc": "battery_soc",
+    "batt_state": "battery_state",
 }
 _SENSOR_SUFFIXES = {
     "temp": "temperature",
